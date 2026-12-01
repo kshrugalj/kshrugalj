@@ -7,7 +7,7 @@
 
 ---
 
-I study computer science at Georgia Tech with a focus on intelligence and cybersecurity. Across four internships I've built full-stack products and security tooling, and most of my work sits where the two meet: AI systems that have to run reliably in the real world, and the infrastructure that carries them — mesh networking without connectivity, real-time telemetry, and incident triage.
+I study computer science at Georgia Tech, focused on intelligence and cybersecurity. Most of my work sits where AI systems meet the infrastructure that carries them: mesh networking without connectivity, real-time telemetry, and incident triage.
 
 ---
 
@@ -43,23 +43,9 @@ I study computer science at Georgia Tech with a focus on intelligence and cybers
 
 ---
 
-## Experience
+## Previously
 
-**Software Engineering Intern** · AitheriA · 2026
-
-- Built a full-stack music-technology crowdfunding platform, contributing to application architecture, production features, and deployment workflows.
-
-**Software Engineer Intern** · WayPave · 2025
-
-- Developed real-time hiring telemetry and data visualization systems.
-
-**Software Engineering Intern** · Velric · 2025
-
-- Built responsive, performant frontend experiences with a focus on usability.
-
-**Information Security Intern** · Arvest Bank · 2025
-
-- Developed cybersecurity awareness systems and security workflows.
+AitheriA · WayPave · Velric · Arvest Bank
 
 ---
 
