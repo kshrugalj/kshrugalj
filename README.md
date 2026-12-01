@@ -25,7 +25,9 @@ I build AI-powered products, full-stack systems, and security-focused software. 
 
 ## Experience
 
-**Chief Architect Intern** · AitheriA · 2026
+**Incoming Software Engineer Intern** · J.B. Hunt · Summer 2027
+
+**Software Engineering Intern** · AitheriA · 2026
 
 Built a full-stack music-technology crowdfunding platform and contributed to application architecture, production features, and deployment workflows.
 
@@ -33,7 +35,7 @@ Built a full-stack music-technology crowdfunding platform and contributed to app
 
 Developed real-time hiring telemetry and data visualization systems.
 
-**Frontend Developer Intern** · Velric · 2025
+**Software Engineering Intern** · Velric · 2025
 
 Built responsive, performant frontend experiences with a focus on usability.
 
