@@ -1,5 +1,6 @@
 # Kshrugal Jangalapalli
 
+**Incoming Software Engineer Intern @ J.B. Hunt · Summer 2027**<br>
 **Computer Science @ Georgia Tech** · Intelligence and Cybersecurity
 
 I build AI-powered products, full-stack systems, and security-focused software. My work sits at the intersection of applied machine learning, human-computer interaction, and production engineering.
@@ -24,8 +25,6 @@ I build AI-powered products, full-stack systems, and security-focused software. 
 | **VibeTexting** | AI-driven communication platform exploring next-generation messaging experiences. | — |
 
 ## Experience
-
-**Incoming Software Engineer Intern** · J.B. Hunt · Summer 2027
 
 **Software Engineering Intern** · AitheriA · 2026
 
