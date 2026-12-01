@@ -15,7 +15,6 @@
 | **net0** | Off-grid emergency reporting over an ESP32 mesh: reports hop device-to-device with no internet or cellular service and surface on a live responder dashboard with AI-assisted incident triage. |
 | **CareerOS** | AI job search and application tracking, covering role discovery, direct-company search, and personalized tracking in one responsive interface. |
 | **AdmitX**<br><sub>formerly MirAI</sub> | AI admissions intelligence platform. **YC VibeCon '25 — Top 25 of 2,000+ applicants**; NexHacks '26 global qualifier, presented at Carnegie Mellon University. |
-| **Recall** | AI cognitive assistant for memory augmentation and intelligent information retrieval. **HogHacks finalist.** |
 | **VibeTexting** | Full-stack messaging platform with AI assistance to draft, personalize, and manage text conversations. |
 
 ---
