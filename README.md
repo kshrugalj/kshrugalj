@@ -1,224 +1,76 @@
-<div align="center">
+# Kshrugal Jangalapalli
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=28&duration=3000&pause=800&color=00F7FF&center=true&vCenter=true&width=900&lines=kshrugal%40gt-core%3A~%24+whoami;CS+%40+Georgia+Tech;Intelligence+%2B+Cybersecurity;Building+AI+Systems" />
+**Computer Science @ Georgia Tech** · Intelligence and Cybersecurity
 
-<br>
+I build AI-powered products, full-stack systems, and security-focused software. My work sits at the intersection of applied machine learning, human-computer interaction, and production engineering.
 
-<a href="https://kshrugalj.vercel.app">
-<img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white"/>
-</a>
-
-<a href="https://linkedin.com/in/kshrugalj">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="https://x.com/KShrugaJ">
-<img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white"/>
-</a>
-
-</div>
+[Portfolio](https://kshrugalj.vercel.app) · [LinkedIn](https://linkedin.com/in/kshrugalj) · [X](https://x.com/KShrugaJ)
 
 ---
 
-```bash
-kshrugal@gt-core:~$ whoami
-```
+## Focus
 
-```text
-Kshrugal Jangalapalli
+- Applied AI and intelligent user experiences
+- Full-stack product engineering
+- Distributed and cloud-based systems
+- Cybersecurity, system hardening, and secure architecture
 
-Computer Science @ Georgia Tech
-Thread: Intelligence + Cybersecurity
+## Selected Work
 
-Building:
-→ AI Products
-→ Distributed Systems
-→ Secure Software
-```
+| Project | Description | Recognition |
+| --- | --- | --- |
+| **AdmitX** *(formerly MirAI)* | AI-powered admissions intelligence platform for improving the college application process. | YC VibeCon '25 · Top 25 of 2,000+ applicants |
+| **Recall** | AI cognitive assistant for memory augmentation and intelligent information retrieval. | HogHacks finalist |
+| **VibeTexting** | AI-driven communication platform exploring next-generation messaging experiences. | — |
 
----
+## Experience
 
-# 🛠 Tech Stack
+**Chief Architect Intern** · AitheriA · 2026
 
-## Languages
+Built a full-stack music-technology crowdfunding platform and contributed to application architecture, production features, and deployment workflows.
 
-```
-Python • Java • TypeScript • JavaScript
-Go • Swift • Dart • SQL • HTML/CSS
-```
+**Software Engineer Intern** · WayPave · 2025
 
-## Frameworks & Libraries
+Developed real-time hiring telemetry and data visualization systems.
 
-```
-React • Next.js • Node.js • NestJS
-FastAPI • Flutter • Tailwind CSS
-Vue.js • Prisma • PyGame • Tkinter
-```
+**Frontend Developer Intern** · Velric · 2025
 
-## Cloud & Infrastructure
+Built responsive, performant frontend experiences with a focus on usability.
 
-```
-AWS • Firebase • Supabase • Vercel
-MongoDB • MySQL • Docker • Git
-Linux • CI/CD
-```
-
-## AI & Security
-
-```
-Machine Learning
-Computer Vision
-LLM Applications
-AI Agents
-Cybersecurity
-System Hardening
-Cloud Security
-```
-
----
-
-# 🚀 Featured Projects
-
-## 🏫 AdmitX (formerly MirAI)
-
-AI-powered admissions intelligence platform designed to improve the college application process.
-
-🏆 YC VibeCon '25 — Top 25 / 2,000+ global applicants  
-📍 Built at Y Combinator Headquarters
-
----
-
-## 🧠 Recall
-
-AI cognitive assistant focused on memory augmentation and intelligent information retrieval.
-
-**Focus:**
-
-```
-AI Interfaces
-Knowledge Systems
-Human-Computer Interaction
-```
-
-🏆 HogHacks Finalist
-
----
-
-## 💬 VibeTexting
-
-AI-driven communication platform exploring next-generation messaging experiences.
-
-**Focus:**
-
-```
-AI
-UX Engineering
-Social Computing
-Interactive Systems
-```
-
----
-
-# 💼 Experience
-
-## Chief Architect Intern — AitheriA (2026)
-
-Built a full-stack music-tech crowdfunding platform.
-
-```
-Stack:
-Next.js
-TypeScript
-Vercel
-Resend API
-
-Built:
-→ Application architecture
-→ Production features
-→ Deployment pipelines
-```
-
----
-
-## Software Engineer Intern — WayPave (2025)
-
-Developed real-time hiring telemetry systems.
-
-```
-Stack:
-Vue.js
-Firebase
-Data Visualization
-```
-
----
-
-## Frontend Developer Intern — Velric (2025)
-
-Built modern frontend interfaces focused on performance and usability.
-
----
-
-## Information Security Intern — Arvest Bank (2025)
+**Information Security Intern** · Arvest Bank · 2025
 
 Developed cybersecurity awareness systems and security workflows.
 
----
+## Technology
 
-# ⚡ Technical Milestones
+**Languages**
 
-```
-🏆 YC VibeCon '25
-   Top 25 / 2,000+ global applicants
-   Built MirAI at Y Combinator HQ
+Python · Java · TypeScript · JavaScript · Go · Swift · Dart · SQL · HTML/CSS
 
+**Frameworks**
 
-🥇 Arvest Hackathon '24
-   1st Place
-   Built multilingual financial AI chatbot
+React · Next.js · Node.js · NestJS · FastAPI · Flutter · Tailwind CSS · Vue.js · Prisma
 
+**Platforms**
 
-🥈 Congressional App Challenge '25
-   2nd Place
-   Built OralScan AI vision screening tool
+AWS · Firebase · Supabase · Vercel · MongoDB · MySQL · Docker · Git · Linux · CI/CD
 
+**Specialties**
 
-🏆 HogHacks '25/'26
-   Back-to-back finalist
-   4th Place Overall
-   Built Recall + ChakraClash
+Machine learning · Computer vision · LLM applications · AI agents · Cybersecurity · Cloud security
 
+## Recognition
 
-🌎 NexHacks '26
-   Global Qualifier
-   Presented AdmitX at CMU
-   800 / 7,000+ applicants
-
-
-🔐 CyberPatriot '24/'25
-   State Finalist
-   Top 5 Gold Division
-   2nd Place Platinum Division
-
-
-💻 U of A Programming Competition
-   5th & 8th Place Regional Finishes
-
-
-🏅 Arkansas Computer Science Student of Distinction
-   Statewide recognition for technical achievements
-```
+- **YC VibeCon '25** — Top 25 of 2,000+ global applicants
+- **NexHacks '26** — Global qualifier; presented AdmitX at Carnegie Mellon University
+- **Arvest Hackathon '24** — First place; built a multilingual financial AI chatbot
+- **Congressional App Challenge '25** — Second place; built OralScan, an AI vision screening tool
+- **HogHacks '25/'26** — Back-to-back finalist; fourth place overall
+- **CyberPatriot '24/'25** — State finalist and top-five Gold Division finisher
+- **Arkansas Computer Science Student of Distinction** — Statewide recognition
 
 ---
 
-<div align="center">
-
-```bash
-kshrugal@gt-core:~$ exit
-
-Connection terminated.
-
-Thanks for visiting.
-```
-
-</div>
+<p align="center">
+  <img alt="GitHub contribution activity" src="dist/github-contribution-grid-snake.svg">
+</p>
