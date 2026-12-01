@@ -3,18 +3,9 @@
 **Incoming Software Engineer Intern @ J.B. Hunt · Summer 2027**<br>
 **Computer Science @ Georgia Tech** · Intelligence and Cybersecurity
 
-I build AI-powered products, full-stack systems, and security-focused software. My work sits at the intersection of applied machine learning, human-computer interaction, and production engineering.
-
 [Portfolio](https://kshrugalj.vercel.app) · [LinkedIn](https://linkedin.com/in/kshrugalj) · [X](https://x.com/KShrugaJ)
 
 ---
-
-## Focus
-
-- Applied AI and intelligent user experiences
-- Full-stack product engineering
-- Distributed and cloud-based systems
-- Cybersecurity, system hardening, and secure architecture
 
 ## Selected Work
 
