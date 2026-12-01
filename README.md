@@ -1,51 +1,22 @@
 # Kshrugal Jangalapalli
 
 **Computer Science @ Georgia Tech** — Intelligence and Cybersecurity<br>
-**Incoming Software Engineer Intern @ J.B. Hunt** — Summer 2027
+**Incoming Software Engineer Intern @ J.B. Hunt** — Summer 2027<br>
+<sub>Previously — AitheriA · WayPave · Velric · Arvest Bank</sub>
 
 [Portfolio](https://kshrugalj.vercel.app) · [LinkedIn](https://linkedin.com/in/kshrugalj) · [X](https://x.com/KShrugaJ)
 
 ---
 
-I study computer science at Georgia Tech, focused on intelligence and cybersecurity. Most of my work sits where AI systems meet the infrastructure that carries them: mesh networking without connectivity, real-time telemetry, and incident triage.
-
----
-
 ## Selected Work
 
-### net0 — Emergency reporting without internet
-**ESP32 · ESP-NOW · FastAPI · React** · Sep 2026 – Present
-
-- Built an off-grid reporting platform where messages hop device-to-device over ESP32 mesh networking, then surface on a live responder dashboard with no internet or cellular service.
-- Implemented the captive-portal reporting form, multi-hop flooding with TTL and duplicate suppression, and BLE gateway ingestion.
-- Added AI-assisted incident clustering and prioritization to help responders triage incoming reports.
-
-### CareerOS — AI job search and application tracking
-**FastAPI · Next.js 16 · Firebase** · May 2026 – Present
-
-- Built a job search and application tracking platform supporting role discovery, direct-company search, and personalized tracking.
-- Designed a responsive interface that keeps discovery, search, and application management in one place.
-
-### AdmitX (formerly MirAI) — AI admissions intelligence
-**YC VibeCon '25 — Top 25 of 2,000+ applicants** · NexHacks '26 — presented at Carnegie Mellon University
-
-- Built an AI-powered admissions platform aimed at improving how students approach the college application process.
-
-### Recall — AI cognitive assistant
-**HogHacks finalist**
-
-- Built an AI assistant for memory augmentation and intelligent information retrieval.
-
-### VibeTexting — AI-assisted messaging
-**Full-stack · AI** · Apr 2026 – Present
-
-- Built a full-stack messaging platform with AI assistance to draft, personalize, and manage text conversations.
-
----
-
-## Previously
-
-AitheriA · WayPave · Velric · Arvest Bank
+| Project | About |
+| :-- | :-- |
+| **net0** | Off-grid emergency reporting over an ESP32 mesh: reports hop device-to-device with no internet or cellular service and surface on a live responder dashboard with AI-assisted incident triage. |
+| **CareerOS** | AI job search and application tracking, covering role discovery, direct-company search, and personalized tracking in one responsive interface. |
+| **AdmitX**<br><sub>formerly MirAI</sub> | AI admissions intelligence platform. **YC VibeCon '25 — Top 25 of 2,000+ applicants**; NexHacks '26 global qualifier, presented at Carnegie Mellon University. |
+| **Recall** | AI cognitive assistant for memory augmentation and intelligent information retrieval. **HogHacks finalist.** |
+| **VibeTexting** | Full-stack messaging platform with AI assistance to draft, personalize, and manage text conversations. |
 
 ---
 
