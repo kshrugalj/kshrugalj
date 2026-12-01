@@ -9,11 +9,25 @@
 
 ## Selected Work
 
-| Project | Description | Recognition |
-| --- | --- | --- |
-| **AdmitX** *(formerly MirAI)* | AI-powered admissions intelligence platform for improving the college application process. | YC VibeCon '25 · Top 25 of 2,000+ applicants |
-| **Recall** | AI cognitive assistant for memory augmentation and intelligent information retrieval. | HogHacks finalist |
-| **VibeTexting** | AI-driven communication platform exploring next-generation messaging experiences. | — |
+**net0** · Sep 2026–Present
+
+Built an off-grid emergency reporting platform using ESP32 mesh networking (ESP-NOW), FastAPI, and React. Reports hop between devices without internet or cellular service and appear on a live responder dashboard. The system includes a captive-portal reporting form, multi-hop flooding with TTL and duplicate suppression, BLE gateway ingestion, and AI-assisted incident clustering and prioritization.
+
+**CareerOS** · May 2026–Present
+
+Built an AI-powered job search and application tracking platform with FastAPI, Next.js 16, and Firebase. Supports role discovery, direct-company search, and personalized application tracking in a responsive career management experience.
+
+**AdmitX** *(formerly MirAI)*
+
+AI-powered admissions intelligence platform designed to improve the college application process. **YC VibeCon '25 — Top 25 of 2,000+ global applicants.**
+
+**Recall**
+
+AI cognitive assistant focused on memory augmentation and intelligent information retrieval. **HogHacks finalist.**
+
+**VibeTexting** · Apr 2026–Present
+
+Built a full-stack messaging platform with AI-powered assistance to generate, personalize, and manage text conversations, making it easier to draft and refine messages.
 
 ## Experience
 
